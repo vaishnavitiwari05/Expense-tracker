@@ -6,7 +6,7 @@ A responsive, browser-based tracker to record income and expenses and see the ba
 **Project:** Milestone Project 1
 
 - **Live website:** `https://vaishnavitiwari05.github.io/Expense-tracker/`  
-- **Repository:** `https://github.com/vaishnavitiwari05/<repository-name>`
+- **Repository:** `https://github.com/vaishnavitiwari05/Expense-tracker`
 
 ---
 
