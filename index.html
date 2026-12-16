@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Income &amp; Expense Tracker</title>
+  <meta name="description" content="A simple tracker to record income and expenses and see your balance instantly.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container header-row">
+      <h1>💰 Income &amp; Expense Tracker</h1>
+      <button type="button" id="themeBtn" class="btn btn-ghost" aria-pressed="false">🌙 Dark mode</button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ===== Summary cards ===== -->
+    <section aria-labelledby="summary-title">
+      <h2 id="summary-title" class="sr-only">Summary</h2>
+      <div class="summary">
+        <div class="card card-income">
+          <p class="card-label">Total Income</p>
+          <p class="card-value" id="totalIncome">₹0.00</p>
+        </div>
+        <div class="card card-expense">
+          <p class="card-label">Total Expenses</p>
+          <p class="card-value" id="totalExpense">₹0.00</p>
+        </div>
+        <div class="card card-balance">
+          <p class="card-label">Balance</p>
+          <p class="card-value" id="balance">₹0.00</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="layout">
+
+      <!-- ===== Add transaction form ===== -->
+      <section class="panel" aria-labelledby="form-title">
+        <h2 id="form-title">Add Transaction</h2>
+
+        <!-- novalidate: we show our own error messages from script.js -->
+        <form id="transactionForm" novalidate>
+
+          <div class="field">
+            <label for="description">Description</label>
+            <input type="text" id="description" maxlength="50" placeholder="e.g. Lunch at canteen">
+            <p class="error" id="descriptionError" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="amount">Amount (₹)</label>
+            <input type="number" id="amount" step="0.01" placeholder="e.g. 250">
+            <p class="error" id="amountError" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="type">Type</label>
+            <select id="type">
+              <option value="income">Income</option>
+              <option value="expense" selected>Expense</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="category">Category</label>
+            <select id="category">
+              <option value="">— Select a category —</option>
+              <!-- options are added by script.js -->
+            </select>
+            <p class="error" id="categoryError" role="alert"></p>
+          </div>
+
+          <div class="field">
+            <label for="date">Date</label>
+            <input type="date" id="date">
+            <p class="error" id="dateError" role="alert"></p>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Add Transaction</button>
+        </form>
+      </section>
+
+      <!-- ===== Transactions + category summary ===== -->
+      <div class="right-column">
+
+        <section class="panel" aria-labelledby="list-title">
+          <div class="panel-head">
+            <h2 id="list-title">Transactions</h2>
+            <div class="filter">
+              <label for="filterType">Show</label>
+              <select id="filterType">
+                <option value="all">All</option>
+                <option value="income">Income only</option>
+                <option value="expense">Expenses only</option>
+              </select>
+            </div>
+          </div>
+
+          <ul class="transaction-list" id="transactionList"></ul>
+          <!-- shown when there is nothing to display -->
+          <p class="empty" id="emptyMessage">No transactions yet. Add your first income or expense! 🎉</p>
+
+          <button type="button" id="exportBtn" class="btn btn-ghost">⬇ Export CSV</button>
+        </section>
+
+        <section class="panel" aria-labelledby="category-title">
+          <h2 id="category-title">Spending by Category</h2>
+          <ul class="category-list" id="categoryList"></ul>
+          <p class="empty" id="categoryEmpty">Your expense categories will appear here.</p>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Made with HTML, CSS and JavaScript · Data is saved in your browser</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
