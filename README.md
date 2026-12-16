@@ -2,7 +2,7 @@
 
 A responsive, browser-based tracker to record income and expenses and see the balance update instantly. Built with **HTML5, CSS3 and vanilla JavaScript (ES6+)** only. No frameworks.
 
-**Author:** Vaishnavi Tiwari, B.Tech CSE (AI & ML), ABES Engineering College
+**Author:** Vaishnavi Tiwari, B.Tech CSE-AIML, ABES Engineering College
 **Project:** Milestone Project 1
 
 - **Live website:** `https://vaishnavitiwari05.github.io/<repository-name>/`  *(replace with your link after enabling GitHub Pages)*
