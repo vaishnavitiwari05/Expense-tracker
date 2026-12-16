@@ -5,7 +5,7 @@ A responsive, browser-based tracker to record income and expenses and see the ba
 **Author:** Vaishnavi Tiwari, B.Tech CSE-AIML, ABES Engineering College
 **Project:** Milestone Project 1
 
-- **Live website:** `https://vaishnavitiwari05.github.io/<repository-name>/`  *(replace with your link after enabling GitHub Pages)*
+- **Live website:** `https://vaishnavitiwari05.github.io/Expense-tracker/`  
 - **Repository:** `https://github.com/vaishnavitiwari05/<repository-name>`
 
 ---
